@@ -1,0 +1,15 @@
+{
+  "name": " Edge Player",
+  "description": "A sophisticated music player featuring a floating shutter button that expands into a vertical edge sidebar with full playback controls, AI-powered mood analysis, and deep customization options.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+  "requestFramePermissions": [
+     "floating",
+    "featuring",
+    "file access"
+  ]
+    
+  
+  
+}
